@@ -1,0 +1,6 @@
+{
+  "name": "مستشارك الشخصي",
+  "description": "منصة ذكية متكاملة لتوليد وتشخيص الحلول باستخدام البرومبتات الاحترافية المتكاملة في التسويق الرقمي، صناعة المحتوى، التصميم، واللغات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
